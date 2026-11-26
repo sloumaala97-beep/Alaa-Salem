@@ -1,0 +1,175 @@
+﻿<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><style><style>
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #080808;
+  color: white;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  padding: 25px 12px;
+  width: 100%;
+  overflow-x: hidden;
+}
+h1 {
+  color: gold;
+  font-size: clamp(28px, 7vw, 45px);
+  text-shadow: 0 0 20px gold;
+}
+h2 {
+  color: #d4af37;
+}
+button {
+  background: linear-gradient(45deg, #b8860b, gold);
+  color: black;
+  padding: 15px 25px;
+  border: none;
+  border-radius: 30px;
+  font-size: 18px;
+  margin: 10px;
+}
+img {
+  width: 250px;
+  max-width: 90%;
+  height: auto;
+  border-radius: 20px;
+  border: 3px solid gold;
+  animation: royalGlow 3s infinite alternate;
+}
+
+@keyframes royalGlow {
+  0% {
+    filter: drop-shadow(0 0 5px gold);
+    transform: scale(1);
+  }
+  100% {
+    filter: drop-shadow(0 0 30px gold);
+    transform: scale(1.04);
+  }
+}
+
+section {
+  width: 95%;
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 18px;
+  background: rgba(20,20,20,0.9);
+  border: 2px solid #d4af37;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(212,175,55,0.3);
+}
+
+section p {
+  line-height: 2;
+  font-size: 18px;
+}
+
+a {
+  max-width: 100%;
+}
+body {
+  background-image:
+    radial-gradient(circle, gold 1px, transparent 1.5px),
+    radial-gradient(circle, #d4af37 1px, transparent 1.5px);
+  background-size: 100px 100px, 150px 150px;
+  background-position: 0 0, 50px 50px;
+  animation: starsMove 15s linear infinite;
+}
+
+@keyframes starsMove {
+  from {
+    background-position: 0 0, 50px 50px;
+  }
+  to {
+    background-position: 100px 100px, 150px 150px;
+  }
+}
+</style>
+
+</style><img src="https://i.postimg.cc/BnCL74F1/As-png.webp" alt="AS Royal Logo">
+<h1>Alaa Salem</h1>
+<h2>DREAM • CREATE • ACHIEVE</h2>
+
+<div id="ar">
+  <h2>مرحبا بيكم في موقعي</h2>
+  <p>أنا علاء سالم، أهلاً وسهلاً بيكم.</p>
+</div>
+
+<div id="en">
+<h2>Welcome to my website</h2>
+<p>I love creativity and design.</p>
+</div>
+
+<button onclick="document.getElementById('ar').style.display='block';document.getElementById('en').style.display='none'">العربية</button>
+
+<button onclick="document.getElementById('en').style.display='block';document.getElementById('ar').style.display='block'">English</button>
+
+<br>
+<button>Contact Me</button><hr>
+
+<section>
+-<section>
+  <h2>من أنا | About Me</h2>
+  <p>
+    أنا علاء سالم، شخص طموح نحب الإبداع
+    والتكنولوجيا والتصميم.
+    نسعى دائماً لتعلّم أشياء جديدة وتحقيق أحلامي.
+  </p>
+  <p>
+    I am Alaa Salem, an ambitious person
+    who loves creativity, technology and design.
+    I always strive to learn new things
+    and achieve my dreams.
+  </p>
+</section>
+
+<section>
+  <h2>مهاراتي | My Skills</h2>
+  <p>🌐 Web Design – تصميم المواقع</p>
+  <p>💡 Creativity – الإبداع</p>
+  <p>💻 Technology – التكنولوجيا</p>
+  <p>🚀 Learning – التعلّم</p>
+</section>
+
+<section>
+  <h2>مشاريعي | My Projects</h2>
+  <div>
+    <h3>Project 01</h3>
+    <p>تصميم مواقع إلكترونية احترافية</p>
+    <p>Professional Website Design</p>
+  </div>
+  <div>
+    <h3>Project 02</h3>
+    <p>تصميم شعارات وهويات بصرية</p>
+    <p>Logo & Brand Design</p>
+  </div>
+  <div>
+    <h3>Project 03</h3>
+    <p>مشاريع إبداعية رقمية</p>
+    <p>Creative Digital Projects</p>
+  </div>
+</section>
+
+<section>
+  <h2>تواصل معي | Contact Me</h2>
+  <p>يسعدني التواصل معكم</p>
+</section>
+
+  <a href="https://wa.me/21626634901"
+     target="_blank"
+     style="background:#25D366;color:white;padding:15px 25px;border-radius:30px;text-decoration:none;display:inline-block;margin:10px;">
+     WhatsApp
+  </a>
+
+  <a href="https://www.facebook.com/ala.bleyda"
+     target="_blank"
+     style="background:#1877F2;color:white;padding:15px 25px;border-radius:30px;text-decoration:none;display:inline-block;margin:10px;">
+     Facebook
+  </a>
+</section>
+</body>
+</html>
